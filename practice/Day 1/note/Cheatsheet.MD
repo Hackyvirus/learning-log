@@ -179,17 +179,25 @@ from packaging.specifiers import SpecifierSet
 MAJOR.MINOR.PATCH = breaking changes . new features . bug fixes
 
 ### `pathlib` — file & folder addresses
+
 ```python
 from pathlib import Path
-p = Path("datasets") / "lifesat" / "lifesat.csv"   # "/" joins parts
-p.exists(); p.is_file(); p.is_dir()
-p.name, p.stem, p.suffix, p.parent   # lifesat.csv, lifesat, .csv, datasets/lifesat
+
+p = Path("datasets") / "lifesat" / "lifesat.csv"  # "/" joins parts
+p.exists();
+p.is_file();
+p.is_dir()
+p.name, p.stem, p.suffix, p.parent  # lifesat.csv, lifesat, .csv, datasets/lifesat
 Path("notes").mkdir(parents=True, exist_ok=True)
-p.write_text("hi"); p.read_text()
-Path(".").iterdir()        # list folder
-Path(".").glob("*.csv")    # this folder only
-Path(".").rglob("*.csv")   # all subfolders too
-p.rename("new.csv"); p.unlink(); p.resolve(); p.stat().st_size
+p.write_text("hi");
+p.read_text()
+Path("").iterdir()  # list folder
+Path("").glob("*.csv")  # this folder only
+Path("").rglob("*.csv")  # all subfolders too
+p.rename("new.csv");
+p.unlink();
+p.resolve();
+p.stat().st_size
 ```
 
 ### `urllib` — fetch from the internet

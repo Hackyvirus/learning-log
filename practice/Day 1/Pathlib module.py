@@ -24,12 +24,12 @@ file.write_text("I am hacker")
 print(file.read_text())
 
 
-for i in Path(".").iterdir():
+for i in Path("").iterdir():
     print(i)
 
-for i in Path(".").glob(".txt"):
+for i in Path("").glob(".txt"):
     print(i)
-for csv in Path(".").rglob("*.txt"):
+for csv in Path("").rglob("*.txt"):
     print(csv)
 
 # Path("Hacker2.txt").unlink()
