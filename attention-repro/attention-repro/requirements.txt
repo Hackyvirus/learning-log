@@ -1,0 +1,7 @@
+# Install PyTorch first with the CUDA command from https://pytorch.org/get-started/locally
+numpy
+pandas
+matplotlib
+sentencepiece
+sacrebleu
+pytest
