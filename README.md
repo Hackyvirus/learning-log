@@ -9,7 +9,7 @@ My public, daily record of the books I read, the code I practise, and the papers
 <!-- STATS:START -->
 | Days logged | Current streak | Longest streak | Last entry |
 |---|---|---|---|
-| 4 | 3 🔥 | 3 | 2026-12-28 |
+| 5 | 1 🔥 | 3 | 2026-12-30 |
 <!-- STATS:END -->
 
 ## 📖 Currently reading
